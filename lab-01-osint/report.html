@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 1 Report: OSINT — Google Dorks &amp; Shodan</title>
+  <link rel="stylesheet" href="../templates/report.css" />
+  <style>
+    @page { @top-right { content: "Lab 1 Report: OSINT — Google Dorks & Shodan | CP353 302 Information & Cyber Security"; } }
+    @page :first { @top-right { content: none; } }
+  </style>
+</head>
+<body>
+  <main class="report">
+    <header class="report-header">
+      <h1 class="report-title">Lab 1 Report: OSINT — Google Dorks &amp; Shodan</h1>
+      <p class="report-subtitle">Course: CP353 302 Information and Cyber Security (Sec 1)</p>
+    </header>
+
+    <table class="meta-table">
+      <tbody>
+        <tr>
+          <td class="meta-label">Name:</td>
+          <td class="meta-value">[Your Name]</td>
+          <td class="meta-label">Student ID:</td>
+          <td class="meta-value">[Your Student ID]</td>
+        </tr>
+        <tr>
+          <td class="meta-label">Course:</td>
+          <td class="meta-value">CP353 302 (Sec 1)</td>
+          <td class="meta-label">Instructor:</td>
+          <td class="meta-value">Arfat Ahmad Khan</td>
+        </tr>
+        <tr>
+          <td class="meta-label">Faculty:</td>
+          <td class="meta-value">College of Computing, KKU</td>
+          <td class="meta-label">Date:</td>
+          <td class="meta-value">December 10, 2026</td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <section>
+      <h2 class="section-heading">1. Finding Staff Emails with Google Dorks</h2>
+      <p class="target-line"><strong>Target:</strong> Ubon Ratchathani University (ubu.ac.th) — General Administration Division</p>
+      <p class="query-label">Google Dork Query Used:</p><div class="code-box">site:ubu.ac.th (inurl:staff OR inurl:people OR inurl:personnel) &quot;@ubu.ac.th&quot;</div>
+      <p>I used this Google Dork to search for staff directory pages inside the ubu.ac.th domain. The search returned a public staff page listing 9 staff members (6 university emails and 3 personal emails):</p>
+      
+      <table class="data-table">
+        <thead>
+          <tr><th class="col-center" style="width: 6%;">#</th><th style="width: 24%;">Name</th><th style="width: 23%;">Role</th><th class="col-nowrap" style="width: 32%;">Email Found</th><th class="col-center" style="width: 15%;">Type</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-center">1</td><td>Mantana Chuaboon</td><td>Acting Director</td><td class="col-nowrap">mantana.j@ubu.ac.th</td><td class="col-center">Organization</td></tr>
+          <tr><td class="col-center">2</td><td>Chakkarin Saguansak</td><td>Acting Division Head</td><td class="col-nowrap">chakkarin.s@ubu.ac.th</td><td class="col-center">Organization</td></tr>
+          <tr><td class="col-center">3</td><td>Kannikar Bokaew</td><td>Admin Officer</td><td class="col-nowrap">kannikar.b@ubu.ac.th</td><td class="col-center">Organization</td></tr>
+          <tr><td class="col-center">4</td><td>Pimchanok Dutsadeekul</td><td>Admin Officer</td><td class="col-nowrap">pimchanok.d@ubu.ac.th</td><td class="col-center">Organization</td></tr>
+          <tr><td class="col-center">5</td><td>Siranut Anpanlam</td><td>Admin Officer</td><td class="col-nowrap">siranut.u@ubu.ac.th</td><td class="col-center">Organization</td></tr>
+          <tr><td class="col-center">6</td><td>Sinlapachai Jongjai</td><td>Audio-Visual Officer</td><td class="col-nowrap">sinlapachai.j@ubu.ac.th</td><td class="col-center">Organization</td></tr>
+          <tr><td class="col-center">7</td><td>Pradit Kaewwongsa</td><td>Administrative Staff</td><td class="col-nowrap">praditjoy@hotmail.com</td><td class="col-center">Personal</td></tr>
+          <tr><td class="col-center">8</td><td>Sawean Wongwit</td><td>Technician</td><td class="col-nowrap">saweanubu@gmail.com</td><td class="col-center">Personal</td></tr>
+          <tr><td class="col-center">9</td><td>Niwat Jamroen</td><td>Electronics Technician</td><td class="col-nowrap">niwuju.48@gmail.com</td><td class="col-center">Personal</td></tr>
+        </tbody>
+      </table>
+      <ul class="notes-list">
+        <li><strong>Observation / Risk:</strong> Public staff names, roles, and email addresses (including 3 personal Gmail/Hotmail accounts) can be easily collected for spam or phishing.</li>
+        <li><strong>Basic Prevention:</strong> Use a web contact form or a general office email instead of listing individual emails in plain text.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="section-heading page-break">2. Finding Publicly Exposed Devices with Shodan</h2>
+      <p class="target-line"><strong>Target:</strong> IP Cameras / DVRs located in Khon Kaen, Thailand</p>
+      <p class="query-label">Shodan Query Used:</p><div class="code-box">city:&quot;Khon Kaen&quot; port:554</div>
+      <p>I searched Shodan for devices in Khon Kaen with port 554 (RTSP) open, which is commonly used by IP cameras and DVRs for video streaming. The search returned 10 exposed devices:</p>
+      
+      <table class="data-table">
+        <thead>
+          <tr><th class="col-center" style="width: 6%;">#</th><th class="col-nowrap" style="width: 19%;">IP Address</th><th style="width: 19%;">ISP</th><th class="col-center" style="width: 20%;">RTSP Status</th><th style="width: 36%;">Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="col-center">1</td><td class="col-nowrap">49.48.121.232</td><td>AWN (3BB)</td><td class="col-center status-ok">200 OK</td><td>H264DVR 1.0 (Shows camera CAM01 with no login)</td></tr>
+          <tr><td class="col-center">2</td><td class="col-nowrap">171.101.87.229</td><td>TRUE BROADBAND</td><td class="col-center status-ok">200 OK</td><td>Open RTSP stream (no authentication)</td></tr>
+          <tr><td class="col-center">3</td><td class="col-nowrap">49.48.146.92</td><td>AWN (3BB)</td><td class="col-center status-ok">200 OK</td><td>Open RTSP stream (no authentication)</td></tr>
+          <tr><td class="col-center">4</td><td class="col-nowrap">125.25.84.96</td><td>TOT / NT</td><td class="col-center status-ok">200 OK</td><td>Rtsp Server (allows RECORD and ANNOUNCE)</td></tr>
+          <tr><td class="col-center">5</td><td class="col-nowrap">223.204.14.112</td><td>AWN (3BB)</td><td class="col-center status-auth">401 Unauthorized</td><td>Embedded Net DVR (Digest MD5 + Basic Auth)</td></tr>
+          <tr><td class="col-center">6</td><td class="col-nowrap">184.82.37.187</td><td>AIS Fibre</td><td class="col-center status-auth">401 Unauthorized</td><td>Password protected (Digest Auth)</td></tr>
+          <tr><td class="col-center">7</td><td class="col-nowrap">49.48.110.187</td><td>AWN (3BB)</td><td class="col-center status-auth">401 Unauthorized</td><td>Password protected (exposes serial in Realm)</td></tr>
+          <tr><td class="col-center">8</td><td class="col-nowrap">49.48.114.146</td><td>AWN (3BB)</td><td class="col-center status-auth">401 Unauthorized</td><td>Password protected (Digest Auth)</td></tr>
+          <tr><td class="col-center">9</td><td class="col-nowrap">49.228.45.55</td><td>AIS Fibre</td><td class="col-center status-auth">401 Unauthorized</td><td>Password protected (Digest Auth)</td></tr>
+          <tr><td class="col-center">10</td><td class="col-nowrap">223.204.12.146</td><td>AWN (3BB)</td><td class="col-center status-auth">401 Unauthorized</td><td>Password protected (Digest MD5)</td></tr>
+        </tbody>
+      </table>
+      
+      <figure class="figure-block figure-single">
+        <img src="assets/image1.png" alt="Figure 1: Shodan result for IP 49.48.121.232 (H264DVR 1.0) showing camera CAM01 without a password." style="max-width: 86%;" />
+        <figcaption class="figure-caption">Figure 1: Shodan result for IP 49.48.121.232 (H264DVR 1.0) showing camera CAM01 without a password.</figcaption>
+      </figure>
+      <ul class="notes-list">
+        <li><strong>Observation / Risk:</strong> 4 out of 10 devices responded with 200 OK without asking for a password. Notably, 49.48.121.232 displayed an indoor camera feed directly on Shodan, which is a clear privacy issue.</li>
+        <li><strong>Basic Prevention:</strong> Close port 554 on the router, use a strong password, keep firmware updated, and use a VPN for remote viewing.</li>
+      </ul>
+    </section>
+
+    <p class="ethical-note"><strong>Note:</strong> This report was done using passive reconnaissance only (Google Search and Shodan) for educational purposes. No login attempts or direct connections to any device were made.</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "student": {
+    "name": "[Your Name]",
+    "studentId": "[Your Student ID]",
+    "faculty": "College of Computing, KKU"
+  },
+  "course": {
+    "code": "CP353 302",
+    "section": "Sec 1",
+    "name": "Information and Cyber Security",
+    "shortName": "Information & Cyber Security",
+    "instructor": "Arfat Ahmad Khan"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "lab-01",
+  "dir": "lab-01-osint",
+  "outputBasename": "Lab1_OSINT_Google_Dorks_and_Shodan",
+  "title": "Lab 1 Report: OSINT — Google Dorks & Shodan",
+  "runningHeader": "Lab 1 Report: OSINT — Google Dorks & Shodan",
+  "date": "December 10, 2026",
+  "sections": [
+    {
+      "heading": "1. Finding Staff Emails with Google Dorks",
+      "blocks": [
+        {
+          "type": "target",
+          "label": "Target:",
+          "text": "Ubon Ratchathani University (ubu.ac.th) — General Administration Division"
+        },
+        {
+          "type": "code",
+          "label": "Google Dork Query Used:",
+          "code": "site:ubu.ac.th (inurl:staff OR inurl:people OR inurl:personnel) \"@ubu.ac.th\""
+        },
+        {
+          "type": "paragraph",
+          "text": "I used this Google Dork to search for staff directory pages inside the ubu.ac.th domain. The search returned a public staff page listing 9 staff members (6 university emails and 3 personal emails):"
+        },
+        {
+          "type": "table",
+          "columns": [
+            { "header": "#", "widthPct": 6, "widthDxa": 540, "align": "center" },
+            { "header": "Name", "widthPct": 24, "widthDxa": 2260 },
+            { "header": "Role", "widthPct": 23, "widthDxa": 2160 },
+            { "header": "Email Found", "widthPct": 32, "widthDxa": 3100, "nowrap": true },
+            { "header": "Type", "widthPct": 15, "widthDxa": 1440, "align": "center" }
+          ],
+          "rows": [
+            ["1", "Mantana Chuaboon", "Acting Director", "mantana.j@ubu.ac.th", "Organization"],
+            ["2", "Chakkarin Saguansak", "Acting Division Head", "chakkarin.s@ubu.ac.th", "Organization"],
+            ["3", "Kannikar Bokaew", "Admin Officer", "kannikar.b@ubu.ac.th", "Organization"],
+            ["4", "Pimchanok Dutsadeekul", "Admin Officer", "pimchanok.d@ubu.ac.th", "Organization"],
+            ["5", "Siranut Anpanlam", "Admin Officer", "siranut.u@ubu.ac.th", "Organization"],
+            ["6", "Sinlapachai Jongjai", "Audio-Visual Officer", "sinlapachai.j@ubu.ac.th", "Organization"],
+            ["7", "Pradit Kaewwongsa", "Administrative Staff", "praditjoy@hotmail.com", "Personal"],
+            ["8", "Sawean Wongwit", "Technician", "saweanubu@gmail.com", "Personal"],
+            ["9", "Niwat Jamroen", "Electronics Technician", "niwuju.48@gmail.com", "Personal"]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "lead": "Observation / Risk:",
+              "text": "Public staff names, roles, and email addresses (including 3 personal Gmail/Hotmail accounts) can be easily collected for spam or phishing."
+            },
+            {
+              "lead": "Basic Prevention:",
+              "text": "Use a web contact form or a general office email instead of listing individual emails in plain text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. Finding Publicly Exposed Devices with Shodan",
+      "pageBreakBefore": true,
+      "blocks": [
+        {
+          "type": "target",
+          "label": "Target:",
+          "text": "IP Cameras / DVRs located in Khon Kaen, Thailand"
+        },
+        {
+          "type": "code",
+          "label": "Shodan Query Used:",
+          "code": "city:\"Khon Kaen\" port:554"
+        },
+        {
+          "type": "paragraph",
+          "text": "I searched Shodan for devices in Khon Kaen with port 554 (RTSP) open, which is commonly used by IP cameras and DVRs for video streaming. The search returned 10 exposed devices:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            { "header": "#", "widthPct": 6, "widthDxa": 500, "align": "center" },
+            { "header": "IP Address", "widthPct": 19, "widthDxa": 1800, "nowrap": true },
+            { "header": "ISP", "widthPct": 19, "widthDxa": 1800 },
+            { "header": "RTSP Status", "widthPct": 20, "widthDxa": 1900, "align": "center", "statusCol": true },
+            { "header": "Notes", "widthPct": 36, "widthDxa": 3500 }
+          ],
+          "rows": [
+            ["1", "49.48.121.232", "AWN (3BB)", "200 OK", "H264DVR 1.0 (Shows camera CAM01 with no login)"],
+            ["2", "171.101.87.229", "TRUE BROADBAND", "200 OK", "Open RTSP stream (no authentication)"],
+            ["3", "49.48.146.92", "AWN (3BB)", "200 OK", "Open RTSP stream (no authentication)"],
+            ["4", "125.25.84.96", "TOT / NT", "200 OK", "Rtsp Server (allows RECORD and ANNOUNCE)"],
+            ["5", "223.204.14.112", "AWN (3BB)", "401 Unauthorized", "Embedded Net DVR (Digest MD5 + Basic Auth)"],
+            ["6", "184.82.37.187", "AIS Fibre", "401 Unauthorized", "Password protected (Digest Auth)"],
+            ["7", "49.48.110.187", "AWN (3BB)", "401 Unauthorized", "Password protected (exposes serial in Realm)"],
+            ["8", "49.48.114.146", "AWN (3BB)", "401 Unauthorized", "Password protected (Digest Auth)"],
+            ["9", "49.228.45.55", "AIS Fibre", "401 Unauthorized", "Password protected (Digest Auth)"],
+            ["10", "223.204.12.146", "AWN (3BB)", "401 Unauthorized", "Password protected (Digest MD5)"]
+          ]
+        },
+        {
+          "type": "figure",
+          "layout": "single",
+          "images": ["assets/image1.png"],
+          "maxWidthPct": 86,
+          "caption": "Figure 1: Shodan result for IP 49.48.121.232 (H264DVR 1.0) showing camera CAM01 without a password."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "lead": "Observation / Risk:",
+              "text": "4 out of 10 devices responded with 200 OK without asking for a password. Notably, 49.48.121.232 displayed an indoor camera feed directly on Shodan, which is a clear privacy issue."
+            },
+            {
+              "lead": "Basic Prevention:",
+              "text": "Close port 554 on the router, use a strong password, keep firmware updated, and use a VPN for remote viewing."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ethicalNote": "This report was done using passive reconnaissance only (Google Search and Shodan) for educational purposes. No login attempts or direct connections to any device were made."
+}
