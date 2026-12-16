@@ -5,6 +5,7 @@ Coursework and lab reports for **CP353 302: Information and Cyber Security (Intr
 - **Course Code:** CP353 302 (Sec 1)
 - **Course Name:** Information and Cyber Security
 - **Instructor:** Arfat Ahmad Khan
+- **Student:** แทนคุณ พันธ์กุล (`673380301-0`)
 - **Faculty:** College of Computing, KKU
 
 ---
@@ -25,7 +26,7 @@ Coursework and lab reports for **CP353 302: Information and Cyber Security (Intr
 - [ ] Capture `ldapsearch -x -h <target-ip>` output screenshot (note lowercase `l`)
 - [ ] Re-run `host -l zonetransfer.me nsztm2.digi.ninja.` (fixing previous typo `zonrtransfer.me`) and capture `dig @nsztm2.digi.ninja zonetransfer.me axfr`
 - [ ] Re-run `sudo nmap -O 192.168.151.129` (using uppercase `-O` instead of lowercase `-o`)
-- [ ] Fill in student Name & Student ID in [`config.json`](./config.json) and rebuild all reports
+- [x] Fill in student Name & Student ID in [`config.json`](./config.json) and rebuild all reports
 
 ---
 

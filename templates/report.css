@@ -5,7 +5,7 @@
   margin: 16mm 17mm 17mm 17mm;
 
   @top-right {
-    font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+    font-family: "Calibri", "Segoe UI", "Leelawadee UI", "Tahoma", Arial, sans-serif;
     font-size: 8.5pt;
     color: #6b7280;
     vertical-align: bottom;
@@ -14,7 +14,7 @@
 
   @bottom-center {
     content: "Page " counter(page);
-    font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+    font-family: "Calibri", "Segoe UI", "Leelawadee UI", "Tahoma", Arial, sans-serif;
     font-size: 8.5pt;
     color: #6b7280;
     vertical-align: top;
@@ -37,7 +37,7 @@ html, body {
   padding: 0;
   background: #ffffff;
   color: #1f2937;
-  font-family: "Calibri", "Segoe UI", Arial, sans-serif;
+  font-family: "Calibri", "Segoe UI", "Leelawadee UI", "Tahoma", Arial, sans-serif;
   font-size: 10.2pt;
   line-height: 1.5;
   -webkit-print-color-adjust: exact;
