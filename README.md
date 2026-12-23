@@ -1,12 +1,27 @@
 # CP353 302 — Information and Cyber Security (Sec 1)
 
-Coursework and lab reports portfolio for **CP353 302: Information and Cyber Security**, Section 1, College of Computing, Khon Kaen University (KKU).
+Coursework, lecture notes, exam study guide, and lab reports portfolio for **CP353 302: Information and Cyber Security**, Section 1, College of Computing, Khon Kaen University (KKU).
 
 - **Course Code:** CP353 302 (Sec 1)
 - **Course Name:** Information and Cyber Security
-- **Instructor:** Arfat Ahmad Khan
+- **Instructor:** Asst. Prof. Dr. Arfat Ahmad Khan
 - **Student:** แทนคุณ พันธ์กุล (`673380301-0`)
 - **Faculty:** College of Computing, KKU
+
+---
+
+## Exam Study Guide & Lecture Notes (อ่านสอบง่ายๆ คลิกที่นี่!)
+
+> **[เปิดอ่านคู่มือสรุปสอบฉบับเต็ม — `EXAM_STUDY_GUIDE.md`](./lectures/EXAM_STUDY_GUIDE.md)**
+> รวมคำอธิบายละเอียดทุกหัวข้อ (ครบทั้ง 4 เลคเชอร์) + วิเคราะห์แนวข้อสอบสั้นๆ + โพยคำย่อ/พอร์ต/คำสั่ง + ข้อสอบจำลอง 50 ข้อพร้อมเฉลยแบบกดเปิด-ปิดได้
+
+| Lecture | Topic | Summary (Markdown) | Original Slides (PPTX) |
+| :--- | :--- | :--- | :--- |
+| **Exam Guide** | **สรุปอ่านสอบครบ 4 เลคเชอร์ + แนวข้อสอบจำลอง** | [**EXAM_STUDY_GUIDE.md**](./lectures/EXAM_STUDY_GUIDE.md) | — |
+| **Lecture 1** | Information & Cyber Security, Footprinting & OSINT | [Lecture 1 Notes](./lectures/Lecture_1_Information_and_Cyber_Security.md) | [Download PPTX](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pptx) |
+| **Lecture 2** | Network Scanning (Nmap, SYN/ACK/XMAS/NULL, Banner Grabbing, Evasion) | [Lecture 2 Notes](./lectures/Lecture_2_Network_Scanning.md) | [Download PPTX](./lectures/slides/Lecture_2_Scanning.pptx) |
+| **Lecture 3a** | Enumeration (NetBIOS, SMB, SNMP, LDAP, DNS, NFS, SMTP, NTP) | [Lecture 3a Notes](./lectures/Lecture_3a_Enumeration.md) | [Download PPTX](./lectures/slides/Lecture_3a_Enumeration.pptx) |
+| **Lecture 3b** | Vulnerability Assessment (VA vs PenTest, CVE/CWE/CVSS, Tools) | [Lecture 3b Notes](./lectures/Lecture_3b_Vulnerability_Assessment.md) | [Download PPTX](./lectures/slides/Lecture_3b_Vulnerability_Assessment.pptx) |
 
 ---
 
@@ -29,4 +44,4 @@ Coursework and lab reports portfolio for **CP353 302: Information and Cyber Secu
 
 ---
 
-> **Disclaimer:** All reconnaissance, scanning, and enumeration exercises in this repository were conducted strictly for educational purposes within an isolated local VMware lab environment (Kali Linux and Metasploitable 2) or using passive/publicly authorized test targets.
+> **Disclaimer:** All reconnaissance, scanning, enumeration, and vulnerability assessment materials in this repository are strictly for educational purposes within authorized/isolated lab environments.
