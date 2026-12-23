@@ -12,12 +12,13 @@ Coursework, lecture notes, exam study guide, and lab reports portfolio for **CP3
 
 ## Exam Study Guide & Lecture Notes (อ่านสอบง่ายๆ คลิกที่นี่!)
 
-> **[เปิดอ่านคู่มือสรุปสอบฉบับเต็ม — `EXAM_STUDY_GUIDE.md`](./lectures/EXAM_STUDY_GUIDE.md)**
-> รวมคำอธิบายละเอียดทุกหัวข้อ (ครบทั้ง 4 เลคเชอร์) + วิเคราะห์แนวข้อสอบสั้นๆ + โพยคำย่อ/พอร์ต/คำสั่ง + ข้อสอบจำลอง 50 ข้อพร้อมเฉลยแบบกดเปิด-ปิดได้
+> - **แบบละเอียดครบทุกหัวข้อ + ข้อสอบจำลอง 50 ข้อ:** [**`EXAM_STUDY_GUIDE.md`**](./lectures/EXAM_STUDY_GUIDE.md)
+> - **แบบสรุปรวบเดียวสั้นๆ อ่านไวก่อนเข้าห้องสอบ:** [**`EXAM_QUICK_SUMMARY.md`**](./lectures/EXAM_QUICK_SUMMARY.md)
 
 | Lecture | Topic | Summary (Markdown) | Original Slides (PPTX) |
 | :--- | :--- | :--- | :--- |
-| **Exam Guide** | **สรุปอ่านสอบครบ 4 เลคเชอร์ + แนวข้อสอบจำลอง** | [**EXAM_STUDY_GUIDE.md**](./lectures/EXAM_STUDY_GUIDE.md) | — |
+| **Exam (ละเอียด)** | **คู่มืออ่านสอบฉบับเต็ม อธิบายละเอียดทุกเรื่อง + ข้อสอบจำลอง 50 ข้อ** | [**EXAM_STUDY_GUIDE.md**](./lectures/EXAM_STUDY_GUIDE.md) | — |
+| **Exam (สรุปรวบเดียว)** | **สรุปสั้นกระชับหน้าเดียว + โพยคำย่อ/พอร์ต + เช็กความแม่น 27 ข้อ** | [**EXAM_QUICK_SUMMARY.md**](./lectures/EXAM_QUICK_SUMMARY.md) | — |
 | **Lecture 1** | Information & Cyber Security, Footprinting & OSINT | [Lecture 1 Notes](./lectures/Lecture_1_Information_and_Cyber_Security.md) | [Download PPTX](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pptx) |
 | **Lecture 2** | Network Scanning (Nmap, SYN/ACK/XMAS/NULL, Banner Grabbing, Evasion) | [Lecture 2 Notes](./lectures/Lecture_2_Network_Scanning.md) | [Download PPTX](./lectures/slides/Lecture_2_Scanning.pptx) |
 | **Lecture 3a** | Enumeration (NetBIOS, SMB, SNMP, LDAP, DNS, NFS, SMTP, NTP) | [Lecture 3a Notes](./lectures/Lecture_3a_Enumeration.md) | [Download PPTX](./lectures/slides/Lecture_3a_Enumeration.pptx) |

@@ -3,6 +3,7 @@
 > **ขอบเขตการสอบ:** ตั้งแต่เรื่องแรกจนถึงเรื่องสุดท้าย ครบทั้ง 4 เลคเชอร์ (`Lecture 1`, `Lecture 2`, `Lecture 3a`, `Lecture 3b`)
 > **ผู้สอน:** Asst. Prof. Dr. Arfat Ahmad Khan — College of Computing, Khon Kaen University
 > **รูปแบบข้อสอบ:** ข้อสอบสั้นๆ เน้น **ข้อกากบาท (Multiple Choice)** + **ข้อเติมคำนิดหน่อย (Fill-in-the-Blank)** ส่วนใหญ่เป็น **การถามความหมาย (Definitions & Concepts)** เช่น *"Scanning คืออะไร?"*
+> **อยากอ่านแบบสรุปรวบเดียวสั้นๆ ก่อนเข้าห้องสอบ:** [เปิดอ่านฉบับย่อ `EXAM_QUICK_SUMMARY.md`](./EXAM_QUICK_SUMMARY.md)
 
 ---
 
