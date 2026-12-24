@@ -157,56 +157,102 @@
 
 ---
 
-## ซ้อมสอบย่อยด่วน 20 ข้อ (ทำเสร็จแล้วนอนได้เลย!)
+## ซ้อมสอบย่อยด่วน (Bilingual EN/TH + English Keywords ในคำตอบ)
 
-**ตอนที่ 1: กากบาท (12 ข้อ)**
-1. ข้อใดต่างจากเพื่อน? — A. WHOIS | B. Google Dorks | C. Shodan | D. `nmap -sS`
-2. ข้อมูลที่ซ่อนอยู่ในไฟล์รูปภาพหรือ PDF (เช่น GPS, ชื่อผู้สร้าง) เรียกว่าอะไร? — A. Banner | B. Metadata | C. MIB | D. Exploit
-3. **Network Scanning** คืออะไร? — A. ดึงรายชื่อ User จาก AD | B. ส่งแพ็กเก็ตตรวจหา Live Hosts, Open Ports, Services และ OS | C. สืบประวัติบริษัทจาก Crunchbase | D. ให้คะแนนความรุนแรงช่องโหว่
-4. การหาเครื่องที่ออนไลน์ในวง LAN โดย **ทำงานได้แม้เครื่องเป้าหมายจะบล็อก Ping (ICMP)** คือวิธีใด? — A. Ping Sweep | B. ARP Scan | C. DNS Zone Transfer | D. Banner Grabbing
-5. การสแกนแบบใด **ไม่ได้เช็กว่าพอร์ตเปิดหรือปิด** แต่ใช้ **เช็กกฎ Firewall**? — A. SYN Scan | B. ACK Scan | C. XMAS Scan | D. NULL Scan
-6. การสแกนที่เปิด Flag **`FIN + PSH + URG`** เรียกว่าอะไร? — A. SYN Scan | B. NULL Scan | C. XMAS Scan | D. Connect Scan
-7. การใช้ `Wireshark` ดักฟังทราฟฟิกเพื่อดูเวอร์ชันเซิร์ฟเวอร์โดยไม่ส่งคำขอตรงๆ คืออะไร? — A. Passive Banner Grabbing | B. Active Banner Grabbing | C. Firewall Evasion | D. Email Harvesting
-8. **Enumeration** ต่างจาก **Scanning** อย่างไร? — A. Enumeration เชื่อมต่อระบบจริงเพื่อดึงข้อมูลเชิงลึก (User, Share, Config) และเสี่ยงถูกจับกว่า | B. Enumeration ไม่แตะเครื่องเป้าหมาย | C. Scanning รุกล้ำกว่า Enumeration | D. ทั้งสองอย่างเหมือนกัน
-9. SNMP เวอร์ชันใดที่ปลอดภัยที่สุดเพราะมีการยืนยันตัวตนและการเข้ารหัส? — A. SNMPv1 | B. SNMPv2c | C. SNMPv3 | D. SNMP-AXFR
-10. ข้อใดคือ **Vulnerability Assessment (VA)**? — A. ลงมือเจาะยึดเซิร์ฟเวอร์จริง | B. ค้นหา วิเคราะห์ และจัดลำดับความสำคัญของช่องโหว่ก่อนโดนแฮก | C. ปิดบัง IP ด้วย Decoy | D. เก็บอีเมลจาก LinkedIn
-11. ข้อใดจับคู่ **CVE** และ **CWE** ได้ถูกต้อง? — A. CVE = คะแนน 0–10, CWE = รหัสช่องโหว่ | B. CVE = รหัสช่องโหว่เฉพาะตัว, CWE = หมวดหมู่ประเภทจุดอ่อนต้นเหตุ | C. เหมือนกัน | D. ใช้กับ Linux เท่านั้น
-12. ผลสแกนแบบใด **อันตรายที่สุด** ต่อองค์กร? — A. True Positive | B. True Negative | C. False Positive | D. False Negative
+> อาจารย์สอนและออกข้อสอบเป็น **ภาษาอังกฤษ** — ในเฉลยจะมี **`English Keywords`** สำคัญที่ต้องจำไว้ตอบและสังเกตในช้อยส์ครับ!
 
-**ตอนที่ 2: เติมคำสั้นๆ (8 ข้อ)**
-1. หลัก CIA Triad ได้แก่ Confidentiality, Integrity และ `____________`
-2. กระบวนการ TCP 3-Way Handshake คือ `SYN` → `________` → `ACK`
-3. การสแกนแบบ **Half-Open Scan** ใช้คำสั่ง Nmap คือ `nmap ______ <IP>` และ GUI อย่างเป็นทางการของ Nmap ชื่อว่า `____________`
-4. การสแกนพอร์ตที่ **ไม่เปิด TCP Flag ใดเลย** เรียกว่า `____________` Scan
-5. พอร์ตมาตรฐานของ **SMB** คือ `______` และของ **DNS** คือ `______`
-6. ช่องโหว่ที่ยอมให้ต่อ SMB Share โดยไม่ต้องใส่รหัสเรียกว่า `____________` และคำขอดึง DNS ทั้งหมด (Zone Transfer) ชื่อว่า `____________`
-7. โค้ดหรือวิธีการที่ใช้เจาะเข้าไปทางช่องโหว่เรียกว่า `____________`
-8. คะแนน CVSS ระดับ **Critical** อยู่ในช่วง `____________`
+**ตอนที่ 1: Multiple Choice / กากบาท (12 ข้อ)**
+1. **Which of the following is NOT Passive Reconnaissance?** *(ข้อใดไม่ใช่ Passive Recon?)*
+   - A. WHOIS lookup | B. Google Dorks | C. Shodan | D. `nmap -sS`
+2. **Hidden data inside files like images, PDFs, or DOCX (e.g., GPS, author, software version) is called _______.** *(ข้อมูลซ่อนในไฟล์เรียกว่า?)*
+   - A. Banner | B. Metadata | C. MIB | D. Exploit
+3. **What is Network Scanning?** *(Network Scanning คืออะไร?)*
+   - A. Extracting usernames from Active Directory
+   - B. Active probing of a network to discover live hosts, open ports, running services/versions, and OS
+   - C. Gathering company growth info from Crunchbase
+   - D. Scoring vulnerabilities from 0.0 to 10.0
+4. **Which host discovery technique works inside a LAN even if ICMP (Ping) is blocked?** *(หาเครื่องออนไลน์ใน LAN ได้แม้ ICMP ถูกบล็อก)*
+   - A. Ping Sweep | B. ARP Scan | C. DNS Zone Transfer | D. Banner Grabbing
+5. **Which scan does NOT determine open/closed ports, but is used to identify firewall rules (filtered vs. unfiltered)?** *(ไม่เช็ก Open/Closed แต่เช็กกฎ Firewall)*
+   - A. SYN Scan | B. ACK Scan | C. XMAS Scan | D. NULL Scan
+6. **Which port scan sets the `FIN`, `PSH`, and `URG` TCP flags together?** *(เปิด Flag FIN+PSH+URG)*
+   - A. SYN Scan | B. NULL Scan | C. XMAS Scan | D. TCP Connect Scan
+7. **Using `Wireshark` or `tcpdump` to sniff network traffic for server versions without direct interaction is called _______.** *(ดักฟังหาเวอร์ชันโดยไม่ส่งคำขอตรงๆ)*
+   - A. Passive Banner Grabbing | B. Active Banner Grabbing | C. Firewall Evasion | D. Email Harvesting
+8. **How does Enumeration differ from Scanning?** *(Enumeration ต่างจาก Scanning อย่างไร?)*
+   - A. Enumeration makes active connections to extract detailed info (users, shares, configs) and is more intrusive than Scanning
+   - B. Enumeration never interacts with the target
+   - C. Scanning is more intrusive than Enumeration
+   - D. Both are identical
+9. **Which SNMP version provides both authentication and encryption?** *(SNMP เวอร์ชันใดมีทั้งยืนยันตัวตนและเข้ารหัส?)*
+   - A. SNMPv1 | B. SNMPv2c | C. SNMPv3 | D. SNMP-AXFR
+10. **What is Vulnerability Assessment (VA)?** *(Vulnerability Assessment คืออะไร?)*
+    - A. Actively exploiting vulnerabilities to take over a server
+    - B. Systematic process of identifying, analyzing, classifying, and prioritizing vulnerabilities before attackers exploit them
+    - C. Hiding the attacker's IP with decoy hosts
+    - D. Harvesting company email addresses from LinkedIn
+11. **Which pair correctly distinguishes CVE and CWE?** *(แยก CVE กับ CWE)*
+    - A. CVE = 0–10 score, CWE = unique vulnerability ID
+    - B. CVE = unique ID for a specific public vulnerability, CWE = category of root-cause weakness types
+    - C. Both mean the exact same thing
+    - D. Used only for Linux systems
+12. **Which scanning result is the MOST dangerous for an organization?** *(ผลสแกนแบบใดอันตรายที่สุด?)*
+    - A. True Positive | B. True Negative | C. False Positive | D. False Negative
+
+**ตอนที่ 2: Fill-in-the-Blank / เติมคำภาษาอังกฤษ (8 ข้อ)**
+1. The CIA Triad stands for Confidentiality, Integrity, and `____________`. *(หลัก 3 ประการความปลอดภัย)*
+2. The TCP 3-Way Handshake sequence is `SYN` → `________` → `ACK`.
+3. A **Half-Open Scan** uses `nmap ______ <IP>`, and the official GUI for Nmap is called `____________`.
+4. A port scan that sends TCP packets with **no flags set** is called a `____________` Scan.
+5. The default port for **SMB** (Direct) is `______`, and for **DNS** is `______`.
+6. Connecting to an SMB share without credentials is called a `____________`, and requesting a full DNS database copy (Zone Transfer) uses `____________`.
+7. A method, code, or tool used to take advantage of a vulnerability is called an `____________`. *(โค้ด/วิธีเจาะช่องโหว่)*
+8. A **Critical** CVSS v3.x severity rating ranges from `____________`.
+
+**ตอนที่ 3: Mini Short-Answer / ซ้อมตอบสั้นๆ เป็นภาษาอังกฤษ (5 ข้อเก็งสุด!)**
+1. **What is Network Scanning?**
+2. **What is the difference between Passive and Active Reconnaissance?**
+3. **What is Enumeration?**
+4. **What is the difference between Vulnerability Assessment (VA) and Penetration Testing (PenTest)?**
+5. **What is the difference between False Positive and False Negative?**
 
 <details>
-<summary><b>คลิกดูเฉลย 20 ข้อ</b></summary>
+<summary><b>คลิกดูเฉลยทั้งหมด (พร้อม English Keywords เก็บคะแนน)</b></summary>
 
-- **กากบาท (12 ข้อ):**
-  1. **D** (`nmap -sS` เป็น Active ส่วน A/B/C เป็น Passive)
-  2. **B** (Metadata — ดึงด้วย `exiftool` / `FOCA`)
-  3. **B** (นิยามของ Network Scanning)
-  4. **B** (ARP Scan ทำงาน Layer 2 ในวง LAN ไม่สนการบล็อก ICMP)
-  5. **B** (ACK Scan ใช้เช็ก Firewall)
-  6. **C** (XMAS Scan = `FIN + PSH + URG`)
-  7. **A** (Passive Banner Grabbing)
-  8. **A** (Enumeration ดึงข้อมูลลึกและรุกล้ำกว่า Scanning)
-  9. **C** (SNMPv3)
-  10. **B** (VA = ค้นหา วิเคราะห์ จัดลำดับ ไม่เจาะจริง)
-  11. **B** (CVE = รหัสช่องโหว่เฉพาะตัว, CWE = หมวดจุดอ่อนต้นเหตุ)
-  12. **D** (False Negative = มีช่องโหว่จริงแต่หาไม่เจอ อันตรายสุด!)
-- **เติมคำ (8 ข้อ):**
-  1. `Availability`
-  2. `SYN-ACK`
-  3. `-sS`, `Zenmap`
-  4. `NULL`
-  5. `445`, `53`
-  6. `Null Session`, `AXFR`
-  7. `Exploit`
-  8. `9.0 – 10.0`
+- **ตอนที่ 1 — Multiple Choice (12 ข้อ):**
+  1. **D** — Keywords: `Active Reconnaissance` (`nmap -sS` sends packets directly) vs `Passive` (WHOIS, Google Dorks, Shodan)
+  2. **B** — Keywords: `Metadata` (extracted with `exiftool` / `FOCA`)
+  3. **B** — Keywords: `Active probing`, `live hosts`, `open ports`, `services/versions`, `OS`
+  4. **B** — Keywords: `ARP Scan` (`Address Resolution Protocol`, Layer 2 LAN, works when `ICMP blocked`)
+  5. **B** — Keywords: `ACK Scan` (`-sA`), `firewall rules`, `filtered vs. unfiltered`
+  6. **C** — Keywords: `XMAS Scan` (`-sX`), `FIN + PSH + URG`
+  7. **A** — Keywords: `Passive Banner Grabbing` (`no direct interaction`, `sniffing`, `Wireshark`/`tcpdump`)
+  8. **A** — Keywords: `active connections`, `detailed information` (`users`, `shares`, `configs`), `more intrusive`
+  9. **C** — Keywords: `SNMPv3` (`authentication` + `encryption`)
+  10. **B** — Keywords: `identify`, `analyze`, `classify`, `prioritize vulnerabilities` (no exploitation)
+  11. **B** — Keywords: `CVE` = specific vulnerability ID, `CWE` = root-cause weakness category
+  12. **D** — Keywords: `False Negative` (`missed real vulnerability`, false sense of security)
+
+- **ตอนที่ 2 — Fill-in-the-Blank (8 ข้อ — เขียนเป็นภาษาอังกฤษ):**
+  1. **`Availability`**
+  2. **`SYN-ACK`** *(or `SYN+ACK`)*
+  3. **`-sS`**, **`Zenmap`**
+  4. **`NULL`** *(or `NULL Scan`)*
+  5. **`445`**, **`53`**
+  6. **`Null Session`**, **`AXFR`**
+  7. **`Exploit`**
+  8. **`9.0 – 10.0`** *(or `9.0-10.0`)*
+
+- **ตอนที่ 3 — English Short-Answer Model + Keywords (เอาไปเขียนตอบได้เลย!):**
+  1. **Network Scanning:** The process of **actively probing a network** to discover **live hosts**, **open ports**, **running services & versions**, **operating systems (OS)**, and **firewalls**.
+     - *Must-have Keywords:* `active probing`, `live hosts`, `open ports`, `services/versions`, `OS`
+  2. **Passive vs. Active Recon:** **Passive recon** gathers information from public sources **without directly interacting** with the target (low detection risk), while **Active recon** **directly interacts** with the target system (more detailed, higher detection risk).
+     - *Must-have Keywords:* `without direct interaction` vs `direct interaction`, `detection risk`
+  3. **Enumeration:** The process of **actively connecting** to a target system to extract **detailed, structured information** such as **usernames**, **groups**, **network shares**, **SNMP/LDAP/DNS records**, and **configurations**.
+     - *Must-have Keywords:* `active connection`, `detailed information`, `usernames`, `shares`, `configurations`
+  4. **VA vs. PenTest:** **Vulnerability Assessment (VA)** focuses on **breadth** — **identifying, classifying, and prioritizing** vulnerabilities **without exploiting** them; **Penetration Testing (PenTest)** focuses on **depth** — **actively exploiting** vulnerabilities to test real-world impact.
+     - *Must-have Keywords:* `breadth` / `identify & prioritize` (VA) vs `depth` / `actively exploit` (PenTest)
+  5. **False Positive vs. False Negative:** A **False Positive** reports a vulnerability that **does not exist**, while a **False Negative** **fails to detect a real vulnerability** (**most dangerous** because it leaves the system exposed).
+     - *Must-have Keywords:* `does not exist` (False Positive) vs `fails to detect real vulnerability` / `most dangerous` (False Negative)
 
 </details>

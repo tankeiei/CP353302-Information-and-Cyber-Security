@@ -136,43 +136,45 @@
 
 ---
 
-## ส่วนที่ 4: เช็กความแม่นด่วน (15 กากบาท + 12 เติมคำ)
+## ส่วนที่ 4: เช็กความแม่นด่วน (Bilingual EN/TH + English Keywords)
 
-### กากบาท (15 ข้อ)
-1. ความต่างของ Cyber Security กับ InfoSec? — A. InfoSec เฉพาะกระดาษ | B. Cyber เน้นระบบดิจิทัล, InfoSec ครอบคลุมทั้งดิจิทัลและกายภาพ | C. เหมือนกัน | D. ใช้เฉพาะภาครัฐ
-2. ข้อใดคือ Passive Reconnaissance? — A. `nmap -sS` | B. Telnet Banner Grabbing | C. Google Dorks, WHOIS, Shodan | D. Ping Sweep
-3. Google Dork ใดใช้หานามสกุลไฟล์? — A. `site:` | B. `intitle:` | C. `filetype:` | D. `inurl:`
-4. เครื่องมือใดดึง Metadata จาก PDF/DOCX? — A. `FOCA` & `exiftool` | B. `Zenmap` | C. `arp-scan` | D. `Nikto`
-5. "Google is for websites. ______ is for devices." — A. Maltego | B. Shodan | C. Hunter.io | D. Wappalyzer
-6. **Network Scanning** คืออะไร? — A. หาข้อมูลใน LinkedIn | B. ส่งแพ็กเก็ตตรวจหา Live Hosts, Open Ports, Services และ OS | C. เจาะด้วย Metasploit | D. สร้าง SSL Cert
-7. ข้อใดคือ **Half-Open Scan**? — A. `-sT` | B. SYN Scan (`-sS`) | C. ACK Scan (`-sA`) | D. NULL Scan (`-sN`)
-8. การสแกนใดใช้เช็กกฎ Firewall (ไม่เช็ก Open/Closed)? — A. SYN | B. XMAS | C. ACK | D. Ping Sweep
-9. XMAS Scan เปิด TCP Flags ใด? — A. SYN, ACK | B. FIN, PSH, URG | C. RST, SYN, FIN | D. ไม่มีเลย
-10. ข้อดีของ ARP Scan ใน LAN คือ? — A. สแกนข้ามโลกได้ | B. ทำงานได้แม้ ICMP ถูกบล็อก | C. ดึงรหัส AD ได้ | D. ไม่ต้องใช้สิทธิ์ root
-11. ข้อใดคือ Passive Banner Grabbing? — A. `curl -I` | B. `nmap -sV` | C. `Wireshark` / `tcpdump` | D. `nc <IP> 80`
-12. `nmap -f` คือเทคนิค Evasion แบบใด? — A. Decoy | B. Packet Fragmentation | C. Source Port | D. IP Spoofing
-13. จุดประสงค์หลักของ Enumeration คือ? — A. หา Live Host | B. เชื่อมต่อดึงข้อมูลลึก (User, Shares, SNMP, DNS) | C. คำนวณ CVSS | D. เข้ารหัส AES
-14. SNMP เวอร์ชันใดมี Authentication + Encryption? — A. v1 | B. v2c | C. v3 | D. AXFR
-15. **False Negative** คืออะไร? — A. แจ้งว่ามีทั้งที่ไม่มี | B. **ไม่พบช่องโหว่ทั้งที่จริงมีอยู่** | C. พบช่องโหว่ถูกต้อง | D. สแกนเนอร์ค้าง
+### Multiple Choice / กากบาท (15 ข้อ)
+1. **Cyber Security vs. Information Security:** — A. InfoSec is paper only | B. Cyber protects **digital systems/networks**, InfoSec protects **both digital and physical** info | C. Identical | D. Government only
+2. **Which is Passive Reconnaissance?** — A. `nmap -sS` | B. Telnet Banner Grabbing | C. **Google Dorks, WHOIS, Shodan** | D. Ping Sweep
+3. **Which Google Dork searches by file extension (e.g., PDF)?** — A. `site:` | B. `intitle:` | C. `filetype:` | D. `inurl:`
+4. **Which tools extract Metadata from PDF/DOCX?** — A. **`FOCA` & `exiftool`** | B. `Zenmap` | C. `arp-scan` | D. `Nikto`
+5. **"Google is for websites. ______ is for devices on the internet."** — A. Maltego | B. **Shodan** | C. Hunter.io | D. Wappalyzer
+6. **What is Network Scanning?** — A. Checking LinkedIn | B. **Active probing to find live hosts, open ports, services/versions, and OS** | C. Exploiting with Metasploit | D. Creating SSL certs
+7. **Which scan is called a Half-Open Scan?** — A. `-sT` | B. **SYN Scan (`-sS`)** | C. ACK Scan (`-sA`) | D. NULL Scan (`-sN`)
+8. **Which scan detects firewall rules (filtered vs. unfiltered), NOT open/closed?** — A. SYN | B. XMAS | C. **ACK (`-sA`)** | D. Ping Sweep
+9. **Which TCP flags are set in an XMAS Scan?** — A. SYN, ACK | B. **`FIN`, `PSH`, `URG`** | C. RST, SYN, FIN | D. None
+10. **Main advantage of ARP Scan inside a LAN?** — A. Works over the internet | B. **Works even if ICMP (Ping) is blocked** | C. Dumps AD passwords | D. No root needed
+11. **Which is Passive Banner Grabbing?** — A. `curl -I` | B. `nmap -sV` | C. **`Wireshark` / `tcpdump`** (sniffing) | D. `nc <IP> 80`
+12. **`nmap -f` uses which Firewall Evasion technique?** — A. Decoy | B. **Packet Fragmentation** | C. Source Port | D. IP Spoofing
+13. **Main goal of Enumeration?** — A. Find live hosts | B. **Actively connect to extract detailed info (users, shares, SNMP, LDAP, DNS)** | C. Compute CVSS | D. AES encryption
+14. **Which SNMP version adds authentication and encryption?** — A. v1 | B. v2c | C. **SNMPv3** | D. AXFR
+15. **What is a False Negative?** — A. Reports a flaw that doesn't exist | B. **Fails to detect a real vulnerability** *(most dangerous!)* | C. Correctly detects a flaw | D. Scanner crash
 
-### เติมคำ (12 ข้อ)
-1. CIA Triad: Confidentiality, Integrity และ `____________`
-2. เครื่องมือ Email Harvesting (`-d domain -b google`) คือ `____________`
-3. TCP 3-Way Handshake: `SYN` → `________` → `ACK`
-4. การสแกนที่ไม่เปิด TCP Flag ใดเลยคือ `____________` Scan
-5. Official GUI ของ Nmap ชื่อว่า `____________`
-6. คำสั่ง Nmap ตรวจ Service & Version คือ `nmap ______ <IP>`
-7. ป้องกัน Banner ใน Apache: `ServerTokens Prod` และ `________________`
-8. การเข้า SMB Share โดยไม่ใส่รหัสเรียกว่า `____________`
-9. Default Community String แบบอ่านอย่างเดียวของ SNMP คือ `____________`
-10. คำขอ DNS Zone Transfer ชื่อว่า `____________`
-11. รหัสช่องโหว่มาตรฐานเรียกว่า `______` / ระบบให้คะแนน 0.0–10.0 เรียกว่า `______`
-12. คะแนน CVSS `9.0 – 10.0` คือระดับ `____________`
+### Fill-in-the-Blank / เติมคำภาษาอังกฤษ (12 ข้อ)
+1. CIA Triad: Confidentiality, Integrity, and `____________`.
+2. CLI tool for Email Harvesting (`-d domain -b google`): `____________`.
+3. TCP 3-Way Handshake: `SYN` → `________` → `ACK`.
+4. Port scan sending packets with **no TCP flags set**: `____________` Scan.
+5. Official GUI for Nmap: `____________`.
+6. Nmap flag for **Service & Version detection**: `nmap ______ <IP>`.
+7. Hide Apache server banner: `ServerTokens Prod` & `________________`.
+8. Unauthenticated SMB share connection: `____________`.
+9. Default read-only SNMPv1/v2c Community String: `____________`.
+10. DNS Zone Transfer request type (TCP port 53): `____________`.
+11. Unique public vulnerability ID: `______` / Root-cause weakness category: `______` / Severity scoring (0.0–10.0): `______`.
+12. CVSS `9.0 – 10.0` severity rating: `____________`.
 
 <details>
-<summary><b>คลิกดูเฉลยทั้งหมด</b></summary>
+<summary><b>คลิกดูเฉลยทั้งหมด (English Keywords)</b></summary>
 
-- **กากบาท:** 1. **B** | 2. **C** | 3. **C** | 4. **A** | 5. **B** | 6. **B** | 7. **B** | 8. **C** | 9. **B** | 10. **B** | 11. **C** | 12. **B** | 13. **B** | 14. **C** | 15. **B**
-- **เติมคำ:** 1. `Availability` | 2. `theHarvester` | 3. `SYN-ACK` | 4. `NULL` | 5. `Zenmap` | 6. `-sV` | 7. `ServerSignature Off` | 8. `Null Session` | 9. `public` | 10. `AXFR` | 11. `CVE`, `CVSS` | 12. `Critical`
+- **Multiple Choice (15):**
+  1. **B** (`digital` vs `digital & physical`) | 2. **C** (`Passive Recon` = no direct interaction) | 3. **C** (`filetype:`) | 4. **A** (`FOCA`, `exiftool`, `Metadata`) | 5. **B** (`Shodan` = devices/IoT) | 6. **B** (`active probing`, `live hosts`, `open ports`, `services`, `OS`) | 7. **B** (`SYN Scan`, `Half-Open`, `-sS`) | 8. **C** (`ACK Scan`, `firewall rules`) | 9. **B** (`FIN, PSH, URG`) | 10. **B** (`ARP Scan`, `ICMP blocked`) | 11. **C** (`Passive Banner Grabbing`, `sniffing`) | 12. **B** (`Fragmentation`, `-f`) | 13. **B** (`Enumeration`, `active connection`, `users/shares/configs`) | 14. **C** (`SNMPv3`, `authentication & encryption`) | 15. **B** (`False Negative`, `missed real vulnerability`)
+- **Fill-in-the-Blank (12 — English Keywords):**
+  1. `Availability` | 2. `theHarvester` | 3. `SYN-ACK` | 4. `NULL` | 5. `Zenmap` | 6. `-sV` | 7. `ServerSignature Off` | 8. `Null Session` | 9. `public` | 10. `AXFR` | 11. `CVE`, `CWE`, `CVSS` | 12. `Critical`
 
 </details>

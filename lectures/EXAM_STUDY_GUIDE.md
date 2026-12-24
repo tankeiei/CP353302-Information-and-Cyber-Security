@@ -474,172 +474,172 @@
 
 ---
 
-## 8. แนวข้อสอบจำลองสั้นๆ สไตล์อาจารย์
+## 8. แนวข้อสอบจำลองสั้นๆ สไตล์อาจารย์ (Bilingual EN/TH + English Keywords)
 
-> ฝึกทำก่อนแล้วค่อยคลิกเปิดกล่องเฉลยด้านล่างได้เลยครับ (กดเปิด-ปิดได้ทันทีบน GitHub!)
+> อาจารย์สอนเป็น **ภาษาอังกฤษ** — ข้อสอบจำลองด้านล่างใส่ทั้ง **ประโยคภาษาอังกฤษแบบข้อสอบจริง** + คำแปลไทย และเน้น **`English Keywords`** ในทุกเฉลยครับ!
 
-### ชุด A: ข้อสอบกากบาท (Multiple Choice — 25 ข้อ)
+### ชุด A: Multiple Choice / ข้อสอบกากบาท (25 ข้อ)
 
 **Lecture 1: Intro & Footprinting / OSINT**
-1. ข้อใดอธิบายความแตกต่างระหว่าง **Cyber Security** กับ **Information Security** ได้ถูกต้องที่สุด?
-   - A. Cyber Security ปกป้องเฉพาะเอกสารกระดาษ ส่วน InfoSec ปกป้องเฉพาะอินเทอร์เน็ต
-   - B. Cyber Security ปกป้องระบบ/เครือข่ายดิจิทัล ส่วน InfoSec ปกป้องข้อมูลทั้งแบบดิจิทัลและกายภาพ
-   - C. ทั้งสองคำมีความหมายเหมือนกัน 100%
-   - D. InfoSec ใช้เฉพาะกับระบบคลาวด์เท่านั้น
-2. การป้องกันไม่ให้ข้อมูลถูกแก้ไขดัดแปลงโดยไม่ได้รับอนุญาต ตรงกับข้อใดใน **CIA Triad**?
+1. **Which statement best explains the difference between Cyber Security and Information Security?** *(ความต่าง Cyber Security vs InfoSec)*
+   - A. Cyber Security protects only paper files, while InfoSec protects only computers
+   - B. Cyber Security protects digital systems, networks, and programs, while InfoSec protects both digital and physical information
+   - C. Both terms have the exact same meaning
+   - D. InfoSec is used only in government agencies
+2. **Preventing unauthorized modification or tampering of data corresponds to which pillar of the CIA Triad?** *(ป้องกันการแก้ไขข้อมูล)*
    - A. Confidentiality  B. Integrity  C. Availability  D. Authentication
-3. **Footprinting** อยู่ในลำดับขั้นใดของ Ethical Hacking?
-   - A. ขั้นตอนแรกสุด (รวบรวมข้อมูลเป้าหมาย)
-   - B. ขั้นตอนหลังจาก Enumeration
-   - C. ขั้นตอนหลังการเจาะระบบ (Exploitation)
-   - D. ขั้นตอนสุดท้ายในการทำรายงาน
-4. ข้อใดเป็น **Passive Reconnaissance**?
-   - A. สแกนพอร์ตด้วย `nmap -sS`
-   - B. ทำ Ping Sweep ทั้งวง Subnet
-   - C. ค้นหาข้อมูลผ่าน Google Dorks, WHOIS และ Shodan
-   - D. เชื่อมต่อ Telnet เข้าพอร์ต 80 ของเป้าหมาย
-5. Google Dork ใดใช้ค้นหาเฉพาะไฟล์นามสกุล PDF บนเว็บไซต์ `example.com`?
+3. **Where does Footprinting (Reconnaissance) fit in the Ethical Hacking lifecycle?** *(Footprinting อยู่ขั้นไหน?)*
+   - A. First phase (information gathering before scanning/attack)
+   - B. After Enumeration
+   - C. After Exploitation
+   - D. Final reporting phase
+4. **Which of the following is an example of Passive Reconnaissance?** *(ตัวอย่าง Passive Recon)*
+   - A. Running `nmap -sS` against a target server
+   - B. Performing a Ping Sweep across a subnet
+   - C. Gathering data using Google Dorks, WHOIS, and Shodan
+   - D. Connecting to port 80 with `telnet`
+5. **Which Google Dork searches specifically for PDF files on `example.com`?** *(หาไฟล์ PDF บน example.com)*
    - A. `site:example.com filetype:pdf`
    - B. `inurl:example.com intitle:pdf`
    - C. `cache:example.com pdf`
    - D. `intext:example.com ext:doc`
-6. เครื่องมือใดใช้สำหรับ **ดึง Metadata** (ชื่อผู้สร้าง ชื่อบริษัท ซอฟต์แวร์) จากไฟล์ PDF และ DOCX?
-   - A. `FOCA` และ `exiftool`  B. `Zenmap`  C. `arp-scan`  D. `snmpwalk`
-7. เครื่องมือใดที่มีสโลแกนว่า *"Google is for websites. ______ is for devices on the internet."*?
+6. **Which tools are used for Metadata Extraction (author, company, GPS, software version) from PDFs and DOCX?** *(ดึง Metadata)*
+   - A. `FOCA` and `exiftool`  B. `Zenmap`  C. `arp-scan`  D. `snmpwalk`
+7. **"Google is for websites. ______ is for devices on the internet."**
    - A. Censys  B. Shodan  C. Maltego  D. Wappalyzer
-8. เครื่องมือใดใช้ตรวจสอบ **Tech Stack ของเว็บไซต์** (Hosting, Framework, CDN/Firewall) ได้ทันที?
+8. **Which tools analyze a website's full technology stack (hosting, frameworks, CDN/firewall)?** *(วิเคราะห์ Tech Stack เว็บ)*
    - A. `theHarvester`  B. `BuiltWith` / `Wappalyzer`  C. `fping`  D. `Nikto`
 
 **Lecture 2: Network Scanning**
-9. **Network Scanning คืออะไร?**
-   - A. การค้นหาประวัติพนักงานใน LinkedIn
-   - B. การส่งแพ็กเก็ตตรวจสอบเครือข่ายเพื่อหา Live Hosts, Open Ports, Services/Versions และ OS
-   - C. การเขียนรายงานสรุปคะแนน CVSS
-   - D. การดึงข้อมูลการจดทะเบียนโดเมนจาก WHOIS
-10. ขั้นตอนแรกของการสแกน (ก่อนจะเริ่ม Port Scan) เพื่อหาว่าเครื่องไหนออนไลน์อยู่ เรียกว่าอะไร?
+9. **What is Network Scanning?** *(Network Scanning คืออะไร?)*
+   - A. Searching employee profiles on LinkedIn
+   - B. Actively probing a network to discover live hosts, open ports, running services/versions, OS, and firewalls
+   - C. Writing a CVSS severity report
+   - D. Looking up domain registration details in WHOIS
+10. **What is the first step of scanning (before port scanning) to find online devices?** *(ขั้นแรกของการสแกนก่อน Port Scan)*
     - A. Banner Grabbing  B. Host Discovery  C. Zone Transfer  D. Vulnerability Scoring
-11. เหตุใด **ARP Scan** จึงมีประสิทธิภาพสูงในการหา Live Hosts ภายในวง LAN?
-    - A. ใช้สแกนข้ามอินเทอร์เน็ตได้ทั่วโลก
-    - B. ทำงานได้แม้เป้าหมายหรือ Firewall จะบล็อก ICMP (Ping)
-    - C. สามารถถอดรหัสผ่านของ Windows ได้
-    - D. ไม่ต้องอยู่ในเครือข่าย LAN เดียวกัน
-12. การสแกนแบบใดที่เรียกว่า **Half-Open Scan** เพราะส่ง `RST` ตัดการเชื่อมต่อแทนการส่ง `ACK`?
+11. **Why is ARP Scan highly effective for discovering live hosts inside a LAN?** *(ข้อดี ARP Scan ใน LAN)*
+    - A. It can scan targets across the global internet
+    - B. It works even if ICMP (Ping) is blocked by hosts or firewalls
+    - C. It cracks Windows Active Directory passwords
+    - D. It works across multiple routers outside the LAN
+12. **Which scan is known as a "Half-Open Scan" because it sends `RST` instead of completing the 3-way handshake with `ACK`?** *(Half-Open Scan)*
     - A. TCP Connect Scan (`-sT`)  B. SYN Scan (`-sS`)  C. ACK Scan (`-sA`)  D. XMAS Scan (`-sX`)
-13. การสแกนแบบใด **ไม่ได้ใช้เช็กว่าพอร์ตเปิดหรือปิด** แต่ใช้เพื่อ **ตรวจสอบกฎของ Firewall**?
+13. **Which scan does NOT check open/closed ports, but helps map firewall rules (filtered vs. unfiltered)?** *(ไม่เช็ก Open/Closed แต่เช็ก Firewall)*
     - A. SYN Scan  B. ACK Scan  C. XMAS Scan  D. NULL Scan
-14. **XMAS Scan (`nmap -sX`)** เปิด TCP Flags ใดบ้าง?
-    - A. `SYN, ACK`  B. `FIN, PSH, URG`  C. `RST, ACK`  D. ไม่เปิด Flag ใดเลย
-15. ข้อใดคือตัวอย่างของ **Passive Banner Grabbing**?
-    - A. ใช้ `curl -I http://<IP>`
-    - B. ใช้ `nmap -sV <IP>`
-    - C. ใช้ `Wireshark` หรือ `tcpdump` ดักฟังทราฟฟิกโดยไม่ส่งคำขอตรงๆ
-    - D. ใช้ `telnet <IP> 80`
-16. เทคนิค Firewall Evasion ในคำสั่ง `nmap -D 192.168.1.1,192.168.1.2,ME <target>` คือข้อใด?
+14. **Which TCP flags are enabled in an XMAS Scan (`nmap -sX`)?** *(Flag ของ XMAS Scan)*
+    - A. `SYN, ACK`  B. `FIN, PSH, URG`  C. `RST, ACK`  D. No flags set
+15. **Which of the following is an example of Passive Banner Grabbing?** *(Passive Banner Grabbing)*
+    - A. Running `curl -I http://<IP>`
+    - B. Running `nmap -sV <IP>`
+    - C. Sniffing traffic using `Wireshark` or `tcpdump` with no direct interaction
+    - D. Running `telnet <IP> 80`
+16. **Which Firewall Evasion technique is used in `nmap -D 192.168.1.1,192.168.1.2,ME <target>`?**
     - A. Fragmentation  B. Decoy Scan  C. Source Port Manipulation  D. Timing Delay
-17. ข้อใดคือการตั้งค่าเพื่อ **ป้องกัน Banner Grabbing** บน Apache Web Server?
-    - A. `ServerTokens Prod` และ `ServerSignature Off`
+17. **Which Apache configuration protects against Banner Grabbing?** *(ปิด Banner บน Apache)*
+    - A. `ServerTokens Prod` and `ServerSignature Off`
     - B. `no_root_squash`
     - C. `AXFR Allow All`
     - D. `Community String = public`
 
 **Lecture 3a: Enumeration**
-18. ข้อใดอธิบายความแตกต่างระหว่าง **Scanning** กับ **Enumeration** ได้ถูกต้องที่สุด?
-    - A. Scanning รุกล้ำกว่าและถูกจับได้ง่ายกว่า Enumeration
-    - B. Enumeration เชื่อมต่อระบบจริงเพื่อดึงข้อมูลลึก เช่น User, Shares, SNMP, LDAP ซึ่งรุกล้ำกว่า Scanning
-    - C. Enumeration ใช้ได้เฉพาะกับเว็บไซต์เท่านั้น
-    - D. Scanning กับ Enumeration คือขั้นตอนเดียวกัน
-19. ช่องโหว่ที่ยอมให้เชื่อมต่อ SMB Share (พอร์ต 445/139) โดยไม่ต้องใส่ Username และ Password เรียกว่าอะไร?
+18. **How does Enumeration differ from Scanning?** *(Enumeration vs Scanning)*
+    - A. Scanning is more intrusive and easily detected than Enumeration
+    - B. Enumeration actively connects to extract detailed info (users, shares, SNMP, LDAP) and is more intrusive than Scanning
+    - C. Enumeration only applies to web servers
+    - D. Scanning and Enumeration are identical
+19. **An unauthenticated connection to an SMB share (port 445/139) with empty username/password is called a _______.**
     - A. Half-Open Session  B. Null Session  C. Decoy Session  D. Blind Session
-20. **SNMP เวอร์ชันใด** ที่มีการยืนยันตัวตนและการเข้ารหัส (Authentication & Encryption) และปลอดภัยที่สุด?
+20. **Which SNMP version supports authentication and encryption and is recommended over v1/v2c?**
     - A. SNMPv1  B. SNMPv2  C. SNMPv2c  D. SNMPv3
-21. คำสั่งใดของ **SMTP (Port 25)** ที่แฮกเกอร์มักใช้ตรวจสอบว่ามีชื่อผู้ใช้/อีเมลนี้อยู่จริงบนเซิร์ฟเวอร์หรือไม่?
+21. **Which SMTP commands (port 25) are abused for user enumeration?** *(คำสั่งเช็ก User บน SMTP)*
     - A. `VRFY`, `EXPN`, `RCPT TO`  B. `GET`, `POST`, `HEAD`  C. `SYN`, `ACK`, `RST`  D. `AXFR`, `PTR`, `MX`
 
 **Lecture 3b: Vulnerability Assessment**
-22. หน้าต่างบ้านที่ไม่ได้ล็อก = Vulnerability, โจรที่อยู่หน้าบ้าน = Threat, การปีนเข้าหน้าต่าง = **ข้อใด**?
+22. **Unlocked window = Vulnerability, Burglar outside = Threat, Climbing through the window = _______.**
     - A. Risk  B. Exploit  C. Asset  D. Control
-23. ข้อใดเปรียบเทียบ **Vulnerability Assessment (VA)** กับ **Penetration Testing (PenTest)** ได้ถูกต้อง?
-    - A. VA เน้นความกว้าง (ค้นหาและจัดลำดับช่องโหว่) ส่วน PenTest เน้นความลึก (ลงมือ Exploit จริง)
-    - B. VA ต้องลงมือเจาะยึดระบบเสมอ ส่วน PenTest แค่รันสแกนเนอร์
-    - C. PenTest ทำทุกวัน ส่วน VA ทำแค่ครั้งเดียว
-    - D. ทั้งคู่ไม่จำเป็นต้องขออนุญาตเจ้าของระบบก่อนทำ
-24. **Credentialed Scan** มีข้อดีอย่างไรเมื่อเทียบกับ Non-Credentialed Scan?
-    - A. ไม่ต้องใช้รหัสผ่านใดๆ
-    - B. เห็นรายละเอียดภายในเครื่องลึกกว่า (เช่น แพตช์ที่ขาด, การตั้งค่า) และแม่นยำกว่า
-    - C. จำลองมุมมองของแฮกเกอร์ภายนอกที่ไม่มีสิทธิ์ใดๆ
-    - D. ใช้เวลาสแกนสั้นที่สุดเสมอโดยไม่ตรวจ OS
-25. เหตุใด **False Negative** ในการสแกนช่องโหว่จึงอันตรายที่สุด?
-    - A. ทำให้เสียเวลาเช็กช่องโหว่ที่ไม่มีอยู่จริง
-    - B. เพราะระบบมีช่องโหว่จริง แต่เครื่องมือหาไม่เจอ ทำให้องค์กรชะล่าใจและอาจถูกโจมตีได้
-    - C. เพราะทำให้เซิร์ฟเวอร์รีสตาร์ทเอง
-    - D. เพราะทำให้คะแนน CVSS กลายเป็น 0.0
+23. **Which statement correctly compares Vulnerability Assessment (VA) and Penetration Testing (PenTest)?**
+    - A. VA focuses on breadth (identifying & prioritizing vulnerabilities without exploiting), while PenTest focuses on depth (actively exploiting vulnerabilities)
+    - B. VA always exploits systems, while PenTest only runs automated scans
+    - C. PenTest is run daily, while VA is run only once
+    - D. Neither requires authorization
+24. **What is the key advantage of a Credentialed Scan over a Non-Credentialed Scan?** *(ข้อดี Credentialed Scan)*
+    - A. It requires no login credentials
+    - B. It provides deeper visibility (missing patches, internal configs) and higher accuracy from an insider perspective
+    - C. It only sees external open ports
+    - D. It skips OS detection completely
+25. **Why is a False Negative the most dangerous result in Vulnerability Assessment?** *(ทำไม False Negative อันตรายสุด?)*
+    - A. It wastes time checking non-existent issues
+    - B. It fails to detect a real vulnerability, creating a false sense of security and leaving the system exposed
+    - C. It automatically reboots the server
+    - D. It resets CVSS scores to 0.0
 
 <details>
-<summary><b>คลิกเพื่อดูเฉลย ชุด A (กากบาท 25 ข้อ)</b></summary>
+<summary><b>คลิกเพื่อดูเฉลย ชุด A (25 ข้อ + English Keywords)</b></summary>
 
-1. **B** — Cyber Security เน้นระบบดิจิทัล ส่วน InfoSec ครอบคลุมทั้งดิจิทัลและกายภาพ
-2. **B** — Integrity = ความถูกต้องครบถ้วน ไม่ถูกแก้ไขโดยไม่ได้รับอนุญาต
-3. **A** — Footprinting/Reconnaissance เป็นขั้นตอนแรกสุด
-4. **C** — ไม่ได้ส่งแพ็กเก็ตติดต่อเครื่องเป้าหมายโดยตรง
-5. **A** — `site:` จำกัดโดเมน, `filetype:` จำกัดนามสกุลไฟล์
-6. **A** — `FOCA` (GUI) และ `exiftool` (CLI) ใช้ดึง Metadata
-7. **B** — Shodan ใช้ค้นหาอุปกรณ์ที่ต่ออินเทอร์เน็ต
-8. **B** — BuiltWith และ Wappalyzer ใช้ดู Tech Stack ของเว็บ
-9. **B** — นิยามตรงๆ ของ Network Scanning
-10. **B** — Host Discovery (Ping Sweep / ARP Scan) ทำก่อน Port Scan
-11. **B** — ARP ทำงานที่ Layer 2 ในวง LAN จึงไม่โดนการบล็อก ICMP
-12. **B** — SYN Scan (`-sS`) = Half-Open Scan
-13. **B** — ACK Scan (`-sA`) ใช้ตรวจจับกฎ Firewall (Unfiltered vs Filtered)
-14. **B** — XMAS Scan เปิด `FIN + PSH + URG`
-15. **C** — Passive คือดักฟังเฉยๆ ไม่ส่งคำขอตรงไปหาเป้าหมาย
-16. **B** — `-D` คือ Decoy Scan ใส่ IP ปลอมหลอกปนกับ `ME`
-17. **A** — Apache ใช้ `ServerTokens Prod` และ `ServerSignature Off`
-18. **B** — Enumeration เชื่อมต่อเข้าไปดึงข้อมูลละเอียด (User/Share/Config) จึงรุกล้ำกว่า Scanning
-19. **B** — SMB Null Session (เชื่อมต่อแบบไม่ใส่ User/Pass)
-20. **D** — SNMPv3 มีทั้ง Authentication และ Encryption
-21. **A** — `VRFY`, `EXPN`, `RCPT TO` เป็นคำสั่ง SMTP
-22. **B** — การลงมือใช้ประโยชน์จากช่องโหว่คือ Exploit
-23. **A** — VA เน้นกว้าง (Identify & Prioritize), PenTest เน้นลึก (Exploit)
-24. **B** — Credentialed Scan ใช้สิทธิ์ล็อกอินจึงเห็นแพตช์และการตั้งค่าภายในได้แม่นยำกว่า
-25. **B** — False Negative = มีช่องโหว่จริงแต่ตรวจไม่เจอ (อันตรายสุด)
+1. **B** — `digital systems/networks` (Cyber Security) vs `digital & physical information` (InfoSec)
+2. **B** — `Integrity` = prevent unauthorized modification/tampering
+3. **A** — `First phase`, `information gathering`
+4. **C** — `Passive Reconnaissance` = `without direct interaction` (Google Dorks, WHOIS, Shodan)
+5. **A** — `site:` (domain) + `filetype:` (extension)
+6. **A** — `Metadata Extraction`: `FOCA` (GUI) & `exiftool` (CLI)
+7. **B** — `Shodan` = search engine for internet-connected devices/IoT
+8. **B** — `BuiltWith` / `Wappalyzer` = website technology stack
+9. **B** — `Network Scanning` = `active probing`, `live hosts`, `open ports`, `services/versions`, `OS`, `firewalls`
+10. **B** — `Host Discovery` (`Ping Sweep` / `ARP Scan`)
+11. **B** — `ARP Scan` = Layer 2 LAN, works even when `ICMP is blocked`
+12. **B** — `SYN Scan` (`-sS`) = `Half-Open Scan` (`SYN` → `SYN-ACK` → `RST`)
+13. **B** — `ACK Scan` (`-sA`) = `firewall rules` (`filtered` vs `unfiltered`)
+14. **B** — `XMAS Scan` (`-sX`) = `FIN`, `PSH`, `URG`
+15. **C** — `Passive Banner Grabbing` = `sniffing` (`Wireshark`/`tcpdump`), `no direct interaction`
+16. **B** — `Decoy Scan` (`-D` adds fake source IPs alongside `ME`)
+17. **A** — Apache banner hardening: `ServerTokens Prod` & `ServerSignature Off`
+18. **B** — `Enumeration` = `active connection`, `detailed info` (`users`, `shares`, `configs`), `more intrusive`
+19. **B** — `Null Session` (empty username & password on SMB `IPC$`)
+20. **D** — `SNMPv3` = `authentication` + `encryption`
+21. **A** — SMTP enumeration commands: `VRFY`, `EXPN`, `RCPT TO`
+22. **B** — `Exploit` = taking advantage of a vulnerability
+23. **A** — VA = `breadth` (`identify & prioritize`), PenTest = `depth` (`actively exploit`)
+24. **B** — `Credentialed (Authenticated) Scan` = `insider perspective`, `missing patches`, `higher accuracy`
+25. **B** — `False Negative` = `fails to detect real vulnerability` (`most dangerous`)
 
 </details>
 
 ---
 
-### ชุด B: ข้อสอบเติมคำสั้นๆ (Fill-in-the-Blank — 15 ข้อ)
+### ชุด B: Fill-in-the-Blank / ข้อสอบเติมคำภาษาอังกฤษ (15 ข้อ)
 
-1. หลักการความปลอดภัยข้อมูล 3 ประการ (CIA Triad) ได้แก่ Confidentiality, Integrity และ `____________`
-2. ข่าวกรองที่รวบรวมจากแหล่งข้อมูลเปิดสาธารณะมีชื่อย่อว่า `____________`
-3. เครื่องมือ Command-line สำหรับทำ Email Harvesting ที่ใช้คำสั่ง `______ -d example.com -b google` คือ `____________`
-4. การส่ง ICMP Echo Request ไปยังหลายๆ IP พร้อมกันเพื่อดูว่าเครื่องไหนออนไลน์ เรียกว่า `____________`
-5. โปรโตคอลที่ใช้แปลง IP Address เป็น MAC Address ภายในวง LAN มีชื่อย่อว่า `____________`
-6. TCP 3-Way Handshake ประกอบด้วย 3 ขั้นตอน คือ `SYN` → `________` → `ACK`
-7. การสแกนพอร์ตที่ **ไม่เปิด TCP Flag ใดเลย** เรียกว่า `____________` Scan (คำสั่ง Nmap: `nmap -sN`)
-8. หน้าจอ GUI อย่างเป็นทางการของ Nmap มีชื่อว่า `____________`
-9. คำสั่ง Nmap สำหรับตรวจจับ **Service & Version** ของพอร์ตที่เปิดอยู่คือ `nmap ______ <IP>`
-10. คำสั่ง Nmap สำหรับทำ **Packet Fragmentation** เพื่อหลบหลีก Firewall คือ `nmap ______ <target>`
-11. พอร์ตมาตรฐานของ **SMB** (Direct SMB) คือพอร์ต `______` และพอร์ตของ **LDAP** (แบบไม่เข้ารหัส) คือพอร์ต `______`
-12. Default Community String แบบอ่านอย่างเดียว (Read-only) ของ SNMPv1/v2c คือ `____________`
-13. การดึงฐานข้อมูล DNS ทั้งหมดจาก DNS Server เรียกว่า DNS Zone Transfer โดยใช้คำร้องขอประเภท `____________`
-14. รหัสประจำตัวมาตรฐานของช่องโหว่เฉพาะตัว (เช่น `CVE-2021-44228`) เรียกว่า `______` ส่วนหมวดหมู่จุดอ่อนต้นเหตุ (เช่น `CWE-89`) เรียกว่า `______`
-15. ช่วงคะแนน CVSS **9.0 – 10.0** จัดอยู่ในระดับความรุนแรง `____________`
+1. The three pillars of the **CIA Triad** are Confidentiality, Integrity, and `____________`.
+2. Intelligence gathered from publicly available sources is abbreviated as `____________`.
+3. The CLI tool for Email Harvesting used via `______ -d example.com -b google` is `____________`.
+4. Sending **ICMP Echo Requests** to multiple IP addresses to find live hosts is called a `____________`.
+5. The protocol used inside a LAN to resolve an IP address to a MAC address is `____________`.
+6. The **TCP 3-Way Handshake** consists of `SYN` → `________` → `ACK`.
+7. A port scan that sends TCP packets with **no flags set** is called a `____________` Scan (`nmap -sN`).
+8. The official graphical user interface (GUI) for Nmap is called `____________`.
+9. The Nmap option used for **Service & Version detection** is `nmap ______ <IP>`.
+10. The Nmap option used for **Packet Fragmentation** (firewall evasion) is `nmap ______ <target>`.
+11. The default port for **SMB** (Direct) is `______`, and for unencrypted **LDAP** is `______`.
+12. The default read-only **Community String** in SNMPv1/v2c is `____________`.
+13. Replicating an entire DNS database from a DNS server is called a DNS Zone Transfer using the `____________` request type.
+14. A unique identifier for a specific public vulnerability (e.g., `CVE-2021-44228`) is called a `______`, while a root-cause weakness category (e.g., `CWE-89`) is called a `______`.
+15. A CVSS v3.x score between **9.0 and 10.0** corresponds to the `____________` severity rating.
 
 <details>
-<summary><b>คลิกเพื่อดูเฉลย ชุด B (เติมคำ 15 ข้อ)</b></summary>
+<summary><b>คลิกเพื่อดูเฉลย ชุด B (15 ข้อ — Exact English Keywords)</b></summary>
 
-1. **Availability**
-2. **OSINT** *(Open Source Intelligence)*
-3. **theHarvester**
-4. **Ping Sweep**
-5. **ARP** *(Address Resolution Protocol)*
-6. **SYN-ACK**
-7. **NULL** *(NULL Scan)*
-8. **Zenmap**
+1. **`Availability`**
+2. **`OSINT`** *(Open Source Intelligence)*
+3. **`theHarvester`**
+4. **`Ping Sweep`**
+5. **`ARP`** *(Address Resolution Protocol)*
+6. **`SYN-ACK`** *(or `SYN+ACK`)*
+7. **`NULL`** *(or `NULL Scan`)*
+8. **`Zenmap`**
 9. **`-sV`**
 10. **`-f`**
-11. **445** (SMB), **389** (LDAP)
-12. **`public`** *(ส่วนอ่าน-เขียนคือ `private`)*
+11. **`445`** (SMB), **`389`** (LDAP)
+12. **`public`** *(read-write default is `private`)*
 13. **`AXFR`**
 14. **`CVE`**, **`CWE`**
 15. **`Critical`**
@@ -648,33 +648,43 @@
 
 ---
 
-### ชุด C: ซ้อมตอบสั้นๆ 1–2 บรรทัด ("... คืออะไร?" เผื่ออาจารย์ให้เขียนอธิบาย)
+### ชุด C: Short-Answer Practice / ซ้อมตอบสั้นๆ 1–2 ประโยค (English Model Answers + Keywords)
 
-ลองนึกคำตอบในใจก่อนกดเปิดดูคีย์เวิร์ดสำคัญ (Keywords ที่อาจารย์มักให้คะแนน):
+ลองตอบเป็นภาษาอังกฤษสั้นๆ ก่อนเปิดดูคีย์เวิร์ดที่อาจารย์ให้คะแนนครับ:
 
-1. **Network Scanning คืออะไร?**
-2. **Footprinting (Reconnaissance) คืออะไร? ต่างจาก Scanning อย่างไร?**
-3. **Passive Reconnaissance กับ Active Reconnaissance ต่างกันอย่างไร?**
-4. **Banner Grabbing คืออะไร? แบ่งเป็นกี่ประเภท?**
-5. **Enumeration คืออะไร? ดึงข้อมูลอะไรได้บ้าง?**
-6. **Vulnerability, Threat, Exploit และ Risk ต่างกันอย่างไร?**
-7. **Vulnerability Assessment (VA) คืออะไร? ต่างจาก Penetration Testing อย่างไร?**
-8. **CVE, CWE และ CVSS คืออะไร?**
-9. **False Positive กับ False Negative ต่างกันอย่างไร? อันไหนอันตรายกว่า?**
-10. **Firewall Evasion คืออะไร? ยกตัวอย่าง 2 เทคนิค**
+1. **What is Network Scanning?**
+2. **What is Footprinting (Reconnaissance), and how does it differ from Scanning?**
+3. **What is the difference between Passive and Active Reconnaissance?**
+4. **What is Banner Grabbing, and what are its two types?**
+5. **What is Enumeration, and what information does it extract?**
+6. **Explain the difference between Vulnerability, Threat, Exploit, and Risk.**
+7. **What is Vulnerability Assessment (VA), and how does it differ from Penetration Testing?**
+8. **Explain CVE, CWE, and CVSS.**
+9. **What is the difference between False Positive and False Negative? Which is more dangerous?**
+10. **What is Firewall Evasion? Give 2 examples.**
 
 <details>
-<summary><b>คลิกเพื่อดูแนวคำตอบสั้นๆ ชุด C (พร้อม Keywords เก็บคะแนนเต็ม)</b></summary>
+<summary><b>คลิกเพื่อดูแนวคำตอบภาษาอังกฤษ + Keywords เก็บคะแนนเต็ม (ชุด C)</b></summary>
 
-1. **Network Scanning:** กระบวนการส่งแพ็กเก็ตตรวจสอบเครือข่าย (**Active Probing**) เพื่อค้นหา **Live Hosts (เครื่องที่ออนไลน์)**, **Open Ports (พอร์ตที่เปิด)**, **Services & Versions (บริการและเวอร์ชัน)**, **OS** และ **Firewall**
-2. **Footprinting vs. Scanning:** Footprinting คือขั้นแรกในการ **รวบรวมข้อมูลทั่วไปของเป้าหมาย** (องค์กร โดเมน IP อีเมล) ส่วน Scanning คือขั้นถัดมาที่ **ส่งแพ็กเก็ตตรวจสอบเครื่องและพอร์ตที่เปิดใช้งานจริง**
-3. **Passive vs. Active Recon:** Passive เก็บข้อมูลจากแหล่งสาธารณะ **โดยไม่ติดต่อเป้าหมายโดยตรง** (ตรวจจับยาก เช่น Google Dorks, WHOIS, Shodan) ส่วน Active **ติดต่อ/ส่งแพ็กเก็ตหาเป้าหมายโดยตรง** (ได้ข้อมูลละเอียดกว่าแต่เสี่ยงถูกจับได้ เช่น Ping, Nmap)
-4. **Banner Grabbing:** การดึงข้อมูล **ชื่อซอฟต์แวร์ เวอร์ชัน และ OS** จากบริการบนเซิร์ฟเวอร์ แบ่งเป็น 2 แบบคือ **Passive** (ดักฟังด้วย Wireshark/tcpdump) และ **Active** (ส่งคำขอถามตรงๆ ด้วย telnet/nc/curl/nmap -sV)
-5. **Enumeration:** การ **เชื่อมต่อเข้าหาเป้าหมายอย่างจริงจัง** เพื่อดึงข้อมูลเชิงลึกที่มีโครงสร้าง เช่น **รายชื่อผู้ใช้ (Usernames), กลุ่ม (Groups), โฟลเดอร์ที่แชร์ (Shares), ข้อมูล SNMP, LDAP และ DNS Zone**
-6. **Vulnerability / Threat / Exploit / Risk:** Vulnerability = **จุดอ่อน/ช่องโหว่**, Threat = **ภัยคุกคาม/ผู้โจมตี**, Exploit = **วิธีหรือโค้ดที่ใช้เจาะช่องโหว่**, Risk = **โอกาสและผลกระทบความเสียหาย**หากถูกเจาะสำเร็จ
-7. **VA vs. PenTest:** VA คือการ **ค้นหา วิเคราะห์ และจัดลำดับช่องโหว่** เน้นความกว้าง (ไม่เจาะจริง) ส่วน PenTest คือการ **ลงมือ Exploit ช่องโหว่จริง** เน้นความลึกเพื่อพิสูจน์ผลกระทบทางธุรกิจ
-8. **CVE / CWE / CVSS:** **CVE** = รหัสประจำตัวช่องโหว่เฉพาะตัว, **CWE** = หมวดหมู่ประเภทจุดอ่อนต้นเหตุ, **CVSS** = ระบบให้คะแนนความรุนแรงของช่องโหว่ตั้งแต่ 0.0 ถึง 10.0
-9. **False Positive vs. False Negative:** False Positive = แจ้งว่ามีช่องโหว่ทั้งที่จริงไม่มี, False Negative = **ไม่พบช่องโหว่ทั้งที่จริงมีอยู่** — **False Negative อันตรายกว่า** เพราะทำให้ชะล่าใจและถูกโจมตีได้
-10. **Firewall Evasion:** เทคนิคหลบหลีกการตรวจจับของ Firewall/IDS เพื่อให้การสแกนผ่านเข้าไปได้ ตัวอย่างเช่น **Fragmentation (`-f`)**, **Decoy Scans (`-D`)**, **Source Port Manipulation (`--source-port 443`)**, **Timing (ส่งช้าๆ)**
+1. **Network Scanning:** The process of **actively probing a network** to discover **live hosts**, **open ports**, **running services and versions**, **operating systems (OS)**, and **firewalls**.
+   - *Keywords:* `active probing`, `live hosts`, `open ports`, `services & versions`, `OS`, `firewalls`
+2. **Footprinting vs. Scanning:** **Footprinting** is the **first phase** of ethical hacking to gather **general target info** (organization, domains, IPs, emails), whereas **Scanning** comes next and **actively probes** the network to find **live hosts, open ports, and services**.
+   - *Keywords:* `first phase`, `information gathering` vs `active probing`, `live hosts`, `open ports`
+3. **Passive vs. Active Recon:** **Passive Reconnaissance** collects information from public sources **without directly interacting** with the target (low detection risk; e.g., Google Dorks, WHOIS, Shodan), while **Active Reconnaissance** **directly interacts** with the target system (more detailed, higher detection risk; e.g., Ping, Nmap).
+   - *Keywords:* `without direct interaction`, `low detection risk` vs `direct interaction`, `detectable`
+4. **Banner Grabbing:** Collecting **software name, version, and OS banners** from network services. Two types: **Passive** (sniffing traffic via `Wireshark`/`tcpdump`, no direct interaction) and **Active** (sending direct requests via `telnet`/`nc`/`curl`/`nmap -sV`).
+   - *Keywords:* `software version/OS`, `Passive (sniffing)` vs `Active (direct requests)`
+5. **Enumeration:** **Actively connecting** to a target system to extract **detailed, structured information** such as **usernames**, **groups**, **shared folders (shares)**, **routing tables**, **SNMP MIBs**, **LDAP entries**, and **DNS records**.
+   - *Keywords:* `active connection`, `detailed information`, `usernames`, `groups`, `shares`, `configurations`
+6. **Vulnerability / Threat / Exploit / Risk:** **Vulnerability** = **weakness/flaw** in a system; **Threat** = **potential danger/actor** that may exploit it; **Exploit** = **code/method/tool** used to take advantage of the flaw; **Risk** = **likelihood and impact** of damage ($\text{Threat} \times \text{Vulnerability} \times \text{Impact}$).
+   - *Keywords:* `weakness/flaw`, `potential danger`, `code/method to exploit`, `likelihood & impact`
+7. **VA vs. PenTest:** **Vulnerability Assessment (VA)** is the systematic process of **identifying, analyzing, classifying, and prioritizing** vulnerabilities (**breadth**, **no exploitation**), whereas **Penetration Testing (PenTest)** **actively exploits** vulnerabilities (**depth**) to test real-world impact.
+   - *Keywords:* `identify, classify, prioritize`, `breadth` (VA) vs `actively exploit`, `depth` (PenTest)
+8. **CVE / CWE / CVSS:** **CVE** = **unique standard ID** for a specific public vulnerability; **CWE** = **category of root-cause weakness** types; **CVSS** = **0.0–10.0 numerical severity scoring system** (`None`, `Low`, `Medium`, `High`, `Critical`).
+   - *Keywords:* `unique vulnerability ID`, `weakness category`, `severity score 0.0–10.0`
+9. **False Positive vs. False Negative:** **False Positive** = scanner reports a vulnerability that **does not exist**; **False Negative** = scanner **fails to detect a real vulnerability**. **False Negative is more dangerous** because it creates a false sense of security and leaves the system exposed.
+   - *Keywords:* `does not exist` vs `fails to detect real vulnerability`, `most dangerous`, `false sense of security`
+10. **Firewall Evasion:** Techniques used to **bypass firewall/IDS detection** so scans sneak past without triggering alarms. Examples: **Packet Fragmentation (`-f`)**, **Decoy Scans (`-D`)**, **Source Port Manipulation (`--source-port 53/443`)**, **Timing (low and slow)**.
+    - *Keywords:* `bypass firewall/IDS`, `Fragmentation`, `Decoy Scans`, `Source Port Manipulation`, `Timing`
 
 </details>
