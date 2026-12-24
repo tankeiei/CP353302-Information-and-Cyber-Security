@@ -2,7 +2,7 @@
 
 - **Course:** CP353 302 — Information and Cyber Security
 - **Instructor:** Asst. Prof. Dr. Arfat Ahmad Khan, Department of Computer Science, College of Computing, Khon Kaen University
-- **Original Slides:** [Lecture_2_Scanning.pptx](./slides/Lecture_2_Scanning.pptx) (63 slides)
+- **Slides:** [View PDF](./slides/Lecture_2_Scanning.pdf) | [Download PPTX](./slides/Lecture_2_Scanning.pptx) (63 slides)
 
 ---
 

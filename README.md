@@ -1,6 +1,20 @@
 # CP353 302 — Information and Cyber Security (Sec 1)
 
-Coursework, lecture notes, exam study guide, and lab reports portfolio for **CP353 302: Information and Cyber Security**, Section 1, College of Computing, Khon Kaen University (KKU).
+<!-- TEMP-EXAM-START (ลบส่วนนี้ได้ง่ายๆ หลังสอบเสร็จ) -->
+## Exam Prep (ชั่วคราว — อ่านสอบ)
+
+- **สรุปแบบละเอียด (ครบทุกหัวข้อ + วิเคราะห์แนวข้อสอบ + ข้อสอบจำลอง 50 ข้อ):** [เปิดอ่าน `EXAM_STUDY_GUIDE.md`](./lectures/EXAM_STUDY_GUIDE.md)
+- **สรุปรวบเดียวสั้นๆ (อ่านไวหน้าเดียว + โพยพอร์ต/คำย่อ + เช็กความแม่น 27 ข้อ):** [เปิดอ่าน `EXAM_QUICK_SUMMARY.md`](./lectures/EXAM_QUICK_SUMMARY.md)
+- **พรีวิวสไลด์ PDF (เปิดดูในแอป GitHub มือถือได้ทันที):**
+  - [Lecture 1: Information & Cyber Security (PDF)](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pdf)
+  - [Lecture 2: Network Scanning (PDF)](./lectures/slides/Lecture_2_Scanning.pdf)
+  - [Lecture 3a: Enumeration (PDF)](./lectures/slides/Lecture_3a_Enumeration.pdf)
+  - [Lecture 3b: Vulnerability Assessment (PDF)](./lectures/slides/Lecture_3b_Vulnerability_Assessment.pdf)
+
+---
+<!-- TEMP-EXAM-END -->
+
+Coursework, lecture slides, notes, and lab reports portfolio for **CP353 302: Information and Cyber Security**, Section 1, College of Computing, Khon Kaen University (KKU).
 
 - **Course Code:** CP353 302 (Sec 1)
 - **Course Name:** Information and Cyber Security
@@ -10,19 +24,24 @@ Coursework, lecture notes, exam study guide, and lab reports portfolio for **CP3
 
 ---
 
-## Exam Study Guide & Lecture Notes (อ่านสอบง่ายๆ คลิกที่นี่!)
+## Lecture Slides & Notes
 
-> - **แบบละเอียดครบทุกหัวข้อ + ข้อสอบจำลอง 50 ข้อ:** [**`EXAM_STUDY_GUIDE.md`**](./lectures/EXAM_STUDY_GUIDE.md)
-> - **แบบสรุปรวบเดียวสั้นๆ อ่านไวก่อนเข้าห้องสอบ:** [**`EXAM_QUICK_SUMMARY.md`**](./lectures/EXAM_QUICK_SUMMARY.md)
+| Lecture | Topic | Slides (PDF Preview) | Summary (MD) | Original (PPTX) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lecture 1** | Information & Cyber Security, Footprinting & OSINT | [View PDF](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pdf) | [Notes](./lectures/Lecture_1_Information_and_Cyber_Security.md) | [PPTX](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pptx) |
+| **Lecture 2** | Network Scanning (Nmap, SYN/ACK/XMAS/NULL, Banner Grabbing, Evasion) | [View PDF](./lectures/slides/Lecture_2_Scanning.pdf) | [Notes](./lectures/Lecture_2_Network_Scanning.md) | [PPTX](./lectures/slides/Lecture_2_Scanning.pptx) |
+| **Lecture 3a** | Enumeration (NetBIOS, SMB, SNMP, LDAP, DNS, NFS, SMTP, NTP) | [View PDF](./lectures/slides/Lecture_3a_Enumeration.pdf) | [Notes](./lectures/Lecture_3a_Enumeration.md) | [PPTX](./lectures/slides/Lecture_3a_Enumeration.pptx) |
+| **Lecture 3b** | Vulnerability Assessment (VA vs PenTest, CVE/CWE/CVSS, Tools) | [View PDF](./lectures/slides/Lecture_3b_Vulnerability_Assessment.pdf) | [Notes](./lectures/Lecture_3b_Vulnerability_Assessment.md) | [PPTX](./lectures/slides/Lecture_3b_Vulnerability_Assessment.pptx) |
 
-| Lecture | Topic | Summary (Markdown) | Original Slides (PPTX) |
-| :--- | :--- | :--- | :--- |
-| **Exam (ละเอียด)** | **คู่มืออ่านสอบฉบับเต็ม อธิบายละเอียดทุกเรื่อง + ข้อสอบจำลอง 50 ข้อ** | [**EXAM_STUDY_GUIDE.md**](./lectures/EXAM_STUDY_GUIDE.md) | — |
-| **Exam (สรุปรวบเดียว)** | **สรุปสั้นกระชับหน้าเดียว + โพยคำย่อ/พอร์ต + เช็กความแม่น 27 ข้อ** | [**EXAM_QUICK_SUMMARY.md**](./lectures/EXAM_QUICK_SUMMARY.md) | — |
-| **Lecture 1** | Information & Cyber Security, Footprinting & OSINT | [Lecture 1 Notes](./lectures/Lecture_1_Information_and_Cyber_Security.md) | [Download PPTX](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pptx) |
-| **Lecture 2** | Network Scanning (Nmap, SYN/ACK/XMAS/NULL, Banner Grabbing, Evasion) | [Lecture 2 Notes](./lectures/Lecture_2_Network_Scanning.md) | [Download PPTX](./lectures/slides/Lecture_2_Scanning.pptx) |
-| **Lecture 3a** | Enumeration (NetBIOS, SMB, SNMP, LDAP, DNS, NFS, SMTP, NTP) | [Lecture 3a Notes](./lectures/Lecture_3a_Enumeration.md) | [Download PPTX](./lectures/slides/Lecture_3a_Enumeration.pptx) |
-| **Lecture 3b** | Vulnerability Assessment (VA vs PenTest, CVE/CWE/CVSS, Tools) | [Lecture 3b Notes](./lectures/Lecture_3b_Vulnerability_Assessment.md) | [Download PPTX](./lectures/slides/Lecture_3b_Vulnerability_Assessment.pptx) |
+---
+
+## Assignments
+
+| Assignment | Topic | Status | PDF | DOCX | Notes & Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Assignment 1** | Active Reconnaissance, OS Fingerprinting & Service Enumeration (OS, SMB, NFS, DNS AXFR, Active Directory) | Completed | [View PDF](./assignment-01/Assignment1_Reconnaissance_and_Enumeration.pdf) | [Download DOCX](./assignment-01/Assignment1_Reconnaissance_and_Enumeration.docx) | [Notes & 27 Screenshots](./assignment-01/README.md) |
+
+> **VMware Lab Reference:** [`vm-lab-notes.md`](./vm-lab-notes.md) (Kali Linux, Metasploitable 2 IPs & quick commands)
 
 ---
 
