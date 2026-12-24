@@ -1,7 +1,7 @@
 # สรุปรวบเดียวก่อนสอบ (Quick Summary) — CP353 302 Information and Cyber Security
 
 > **โหมดอ่านเร็ว (ฉบับย่อ):** รวมเฉพาะแก่นสำคัญทั้ง 4 เลคเชอร์ (`Lecture 1`, `Lecture 2`, `Lecture 3a`, `Lecture 3b`) เน้นนิยามสั้นๆ ตารางเปรียบเทียบ พอร์ต คำย่อ และคำสั่งสำหรับข้อกากบาท + เติมคำ
-> **อยากอ่านคำอธิบายละเอียดทุกหัวข้อ + ข้อสอบจำลอง 50 ข้อ:** [เปิดอ่านฉบับเต็ม `EXAM_STUDY_GUIDE.md`](./EXAM_STUDY_GUIDE.md)
+> **สลับเวอร์ชัน:** [ฉบับกลางอ่านรวบรัด 1 ชม. (`EXAM_MID_GUIDE.md`)](./EXAM_MID_GUIDE.md) | [ฉบับละเอียดเต็ม (`EXAM_STUDY_GUIDE.md`)](./EXAM_STUDY_GUIDE.md)
 
 ---
 

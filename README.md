@@ -3,8 +3,9 @@
 <!-- TEMP-EXAM-START (ลบส่วนนี้ได้ง่ายๆ หลังสอบเสร็จ) -->
 ## Exam Prep (ชั่วคราว — อ่านสอบ)
 
-- **สรุปแบบละเอียด (ครบทุกหัวข้อ + วิเคราะห์แนวข้อสอบ + ข้อสอบจำลอง 50 ข้อ):** [เปิดอ่าน `EXAM_STUDY_GUIDE.md`](./lectures/EXAM_STUDY_GUIDE.md)
-- **สรุปรวบเดียวสั้นๆ (อ่านไวหน้าเดียว + โพยพอร์ต/คำย่อ + เช็กความแม่น 27 ข้อ):** [เปิดอ่าน `EXAM_QUICK_SUMMARY.md`](./lectures/EXAM_QUICK_SUMMARY.md)
+- **ฉบับกลาง — แนะนำสำหรับคืนก่อนสอบ (อ่านรวบรัด ~1 ชม. ไม่เน้นโค้ด + ซ้อม 20 ข้อ):** [เปิดอ่าน `EXAM_MID_GUIDE.md`](./lectures/EXAM_MID_GUIDE.md)
+- **ฉบับละเอียด (ครบทุกหัวข้อ + วิเคราะห์แนวข้อสอบ + ข้อสอบจำลอง 50 ข้อ):** [เปิดอ่าน `EXAM_STUDY_GUIDE.md`](./lectures/EXAM_STUDY_GUIDE.md)
+- **ฉบับย่อสุด (สรุปรวบเดียวหน้าเดียว ทวน 10 นาทีก่อนเข้าห้องสอบ):** [เปิดอ่าน `EXAM_QUICK_SUMMARY.md`](./lectures/EXAM_QUICK_SUMMARY.md)
 - **พรีวิวสไลด์ PDF (เปิดดูในแอป GitHub มือถือได้ทันที):**
   - [Lecture 1: Information & Cyber Security (PDF)](./lectures/slides/Lecture_1_Information_and_Cyber_Security.pdf)
   - [Lecture 2: Network Scanning (PDF)](./lectures/slides/Lecture_2_Scanning.pdf)
